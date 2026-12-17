@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osteria Rifugio Al Boz · Borgo Valbelluna · Pizza, spiedo e panorama</title>
+<meta name="description" content="Osteria Rifugio Al Boz a Mel di Borgo Valbelluna (BL): rifugio panoramico sulla Valbelluna con pizza, carne allo spiedo, taglieri e dolci fatti in casa. Gruppi e motociclisti benvenuti.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f2621">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.jpg">
+<style>
+:root{--dark:#1f2621;--acc:#e0a458;--paper:#f5f1ea;--ink:#1a1a18;--muted:#6b6860;--max:1200px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;font-weight:400;background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.04;letter-spacing:-.005em}
+.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+.ey{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--acc);font-weight:500}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:3rem;z-index:100;background:#fff;padding:.5rem 1rem}
+.demo{position:fixed;inset:0 0 auto;z-index:60;background:#111;color:#eee;text-align:center;font-size:.76rem;letter-spacing:.04em;padding:.42rem 1rem}
+.demo b{color:var(--acc);font-weight:500}.demo .s{display:none}@media(max-width:600px){.demo .l{display:none}.demo .s{display:inline}}
+.nav{position:fixed;top:1.95rem;left:0;right:0;z-index:50;color:#fff;transition:background .4s,color .4s}
+.nav.solid,.nav.open{background:rgba(17,17,16,.92);backdrop-filter:blur(8px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand img{height:44px;width:auto;border-radius:4px}
+.brand span{font-family:Cormorant,serif;font-size:1.5rem;letter-spacing:.02em}
+.nav ul{display:flex;gap:2.2rem;list-style:none;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase}
+.nav ul a{text-decoration:none;opacity:.85}.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.7rem;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.btn-a{background:var(--acc);color:#111}.btn-a:hover{background:#fff}
+.btn-o{border:1px solid rgba(255,255,255,.6);color:#fff}.btn-o:hover{background:#fff;color:#111}
+.nav .btn{padding:.7rem 1.2rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;color:#fff}
+@media(max-width:900px){.nav ul{position:fixed;inset:0;height:100vh;flex-direction:column;align-items:center;justify-content:center;gap:2rem;background:#111;font-size:1rem;z-index:-1;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}.nav.open ul{opacity:1;visibility:visible}.burger{display:grid;place-items:center}.nav .btn{display:none}}
+.hero{position:relative;height:100svh;min-height:560px;color:#fff;overflow:hidden;background:#111 url(assets/hero.jpg) center/cover no-repeat}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.hero video.ok{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.25) 60%,rgba(0,0,0,0) 100%),linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.1) 40%,rgba(0,0,0,.75) 100%)}
+.hero h1,.hero p{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(4rem,12vh,8rem)}
+.hero h1{font-size:clamp(3rem,8.5vw,7.2rem);max-width:13ch;margin:1.2rem 0 1.4rem}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.hero p{max-width:46ch;font-size:clamp(1rem,1.4vw,1.15rem);font-weight:300;opacity:.92;margin-bottom:2.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.status{display:inline-flex;align-items:center;gap:.6rem;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#7ad08f}.dot.off{background:#e2876f}
+.fade{opacity:0;transform:translateY(18px);animation:fu 1.2s cubic-bezier(.2,.7,.2,1) forwards}
+.f1{animation-delay:.2s}.f2{animation-delay:.4s}.f3{animation-delay:.6s}
+@keyframes fu{to{opacity:1;transform:none}}
+section{padding:clamp(5rem,11vw,9rem) 0}
+.h2{font-size:clamp(2.4rem,5vw,4.2rem);margin:1rem 0 1.4rem}
+.lead{font-size:1.08rem;color:var(--muted);font-weight:300;max-width:56ch}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.ph{position:relative;overflow:hidden;aspect-ratio:4/5}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.04)}
+.ph.wide{aspect-ratio:16/10}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.6rem;border-top:1px solid #d9d3c5;padding-top:1.6rem}
+.facts b{display:block;font-family:Cormorant,serif;font-size:2.2rem;font-weight:500;color:var(--dark);line-height:1}
+.facts span{font-size:.86rem;color:var(--muted)}
+.menu{background:var(--dark);color:#f3efe6}
+.menu .lead{color:rgba(243,239,230,.7)}
+.dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin-top:3rem}
+.dish figure{overflow:hidden;aspect-ratio:3/4;margin-bottom:1.2rem}
+.dish img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.dish:hover img{transform:scale(1.05)}
+.dish h3{font-size:1.7rem;margin-bottom:.3rem}
+.dish p{font-size:.93rem;color:rgba(243,239,230,.7);font-weight:300}
+.note{margin-top:3rem;text-align:center;font-family:Cormorant,serif;font-style:italic;font-size:1.4rem;color:var(--acc)}
+.band{position:relative;height:70vh;min-height:420px;overflow:hidden;color:#fff;display:grid;place-items:center;text-align:center}
+.band img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.42)}
+.band .wrap{position:relative;z-index:2}
+.band h2{font-size:clamp(2.4rem,6vw,5rem);max-width:16ch;margin:1rem auto 0;font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+.chips span{border:1px solid #cfc7b6;padding:.45rem 1rem;font-size:.82rem;letter-spacing:.06em}
+.info .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+.orari{list-style:none;margin-top:1.6rem}
+.orari li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid #e0d9ca;font-size:.97rem}
+.orari li.oggi{color:var(--dark);font-weight:500}
+.orari li.oggi span:first-child::after{content:" — oggi";color:var(--acc)}
+.links{display:grid;gap:.2rem;margin-top:2rem}
+.links a{display:flex;gap:1rem;align-items:center;text-decoration:none;padding:1rem 0;border-bottom:1px solid #e0d9ca;transition:padding .3s}
+.links a:hover{padding-left:.5rem}
+.links svg{width:20px;height:20px;stroke:var(--acc);fill:none;stroke-width:1.6;flex:none}
+.links small{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.map{min-height:480px;background:#e6e1d6}
+.map iframe{width:100%;height:100%;min-height:480px;border:0;filter:grayscale(.3)}
+footer{background:#111;color:#9c978c;font-size:.8rem;padding:2.6rem 0 5.6rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.mbar{display:none}
+@media(max-width:900px){.split,.info .grid{grid-template-columns:1fr}.dishes{grid-template-columns:1fr 1fr}.ph{aspect-ratio:4/3}.facts b{font-size:1.7rem}
+.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#111}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1.05rem 0;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.mbar a:first-child{background:var(--acc);color:#111}
+.mbar svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8}}
+@media(max-width:520px){.dishes{grid-template-columns:1fr}.dish figure{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.fade{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="demo" role="note">Anteprima proposta da <b>Carlo Popescu</b><span class="l"> · non è il sito ufficiale di Osteria Rifugio Al Boz</span><span class="s"> · non ufficiale</span></div>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="" onerror="this.remove()"><span>Osteria Rifugio Al Boz</span></a>
+  <ul id="menu"><li><a href="#rifugio">Il rifugio</a></li><li><a href="#cucina">In tavola</a></li><li><a href="#gruppi">Gruppi</a></li><li><a href="#orari">Orari</a></li></ul>
+  <a class="btn btn-a" href="tel:+390437540282">Prenota</a>
+  <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+</div></header>
+<main id="main">
+<section class="hero" id="top" aria-label="Benvenuti" style="padding:0">
+  <video id="hv" muted loop playsinline preload="none" poster="assets/hero.jpg" aria-hidden="true"></video>
+  <div class="wrap">
+    <span class="status fade"><span class="dot" id="dot"></span><span id="openTxt">Mel · Borgo Valbelluna</span></span>
+    <h1 class="fade f1">Sopra la Valbelluna, <em>a tavola.</em></h1>
+    <p class="fade f2">Un rifugio in posizione panoramica dove rilassarsi e festeggiare: pizza, carne allo spiedo, taglieri del territorio e dolci fatti in casa.</p>
+    <div class="cta fade f3"><a class="btn btn-a" href="tel:+390437540282">Prenota · 0437 540282</a><a class="btn btn-o" href="#cucina">In tavola</a></div>
+  </div>
+</section>
+<section id="rifugio">
+  <div class="wrap split">
+    <div class="rv"><span class="ey">Il rifugio</span><h2 class="h2">Una vista che vale il viaggio.</h2><p class="lead">L&#x27;Osteria Rifugio Al Boz guarda tutta la Valbelluna dall&#x27;alto. È il posto per una giornata fuori, un pranzo lungo nel weekend o una cena del venerdì con gli amici. Ampio parcheggio e accoglienza per tutti, dalle famiglie ai motoclub.</p><div class="facts"><div><b>Giro pizza</b><span>l&#x27;imperdibile della casa</span></div><div><b>Spiedo</b><span>carne cotta lentamente</span></div><div><b>Weekend</b><span>aperti tutto il giorno</span></div></div></div>
+    <div class="ph rv"><img src="assets/p1.jpg" alt="Panorama di valle e montagne dall&#x27;alto" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+<section class="menu" id="cucina">
+  <div class="wrap">
+    <div class="rv"><span class="ey">In tavola</span><h2 class="h2">Dal forno, dallo spiedo, dalla dispensa.</h2><p class="lead">Una cucina semplice e generosa, pensata per stare a tavola in compagnia.</p></div>
+    <div class="dishes"><article class="dish rv"><figure><img src="assets/d1.jpg" alt="Pizza appena sfornata" loading="lazy" decoding="async"></figure><h3>Giro pizza</h3><p>La formula da non perdere: pizze che arrivano al tavolo una dopo l&#x27;altra.</p></article><article class="dish rv"><figure><img src="assets/d2.jpg" alt="Carne allo spiedo" loading="lazy" decoding="async"></figure><h3>Carne allo spiedo</h3><p>Cotta lentamente, come vuole la tradizione.</p></article><article class="dish rv"><figure><img src="assets/d3.jpg" alt="Tagliere di salumi e formaggi" loading="lazy" decoding="async"></figure><h3>Taglieri tipici</h3><p>Salumi e formaggi del territorio, per un pranzo leggero.</p></article><article class="dish rv"><figure><img src="assets/d4.jpg" alt="Dolce fatto in casa" loading="lazy" decoding="async"></figure><h3>Dolci della casa</h3><p>Preparati da noi, per chiudere in bellezza.</p></article></div>
+    <p class="note rv">Consigliata la prenotazione, soprattutto nel weekend.</p>
+  </div>
+</section>
+<div class="band" aria-label="Strada di montagna con motocicletta"><img id="bandImg" src="assets/band.jpg" alt="" loading="lazy" decoding="async"><div class="wrap rv"><span class="ey" style="color:#fff">Valbelluna</span><h2>Curve, panorama e una tavola che aspetta.</h2></div></div>
+<section id="gruppi">
+  <div class="wrap split">
+    <div class="ph wide rv"><img src="assets/p3.jpg" alt="Gruppo di amici a tavola" loading="lazy" decoding="async"></div>
+    <div class="rv"><span class="ey">Gruppi e motociclisti</span><h2 class="h2">Venite in tanti.</h2><p class="lead">Accogliamo gruppi, compagnie e motoclub: c&#x27;è spazio per le moto, per le tavolate e per le feste. Chiamateci per organizzare il vostro pranzo o la vostra cena.</p><div class="chips"><span>Ampio parcheggio</span><span>Gruppi</span><span>Motoclub</span><span>Feste</span><span>Vista panoramica</span></div></div>
+  </div>
+</section>
+<section class="info" id="orari" style="background:#fff">
+  <div class="wrap grid">
+    <div class="rv"><span class="ey">Orari e prenotazioni</span><h2 class="h2">Ti aspettiamo nel weekend.</h2><ul class="orari" id="orari"><li data-d="1"><span>Lunedì</span><span>Chiuso</span></li><li data-d="2"><span>Martedì</span><span>Chiuso</span></li><li data-d="3"><span>Mercoledì</span><span>Chiuso</span></li><li data-d="4"><span>Giovedì</span><span>Chiuso</span></li><li data-d="5"><span>Venerdì</span><span>09:00–21:00</span></li><li data-d="6"><span>Sabato</span><span>09:00–23:00</span></li><li data-d="0"><span>Domenica</span><span>09:00–21:00</span></li></ul><p style="font-size:.8rem;color:var(--muted);margin-top:.8rem">Orari indicativi dalla scheda turistica ufficiale: meglio prenotare.</p><div class="links"><a href="tel:+390437540282"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Prenotazioni</small>0437 540282</span></a><a href="mailto:rifugioosteriaalboz@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span><small>Email</small>rifugioosteriaalboz@gmail.com</span></a><a href="https://www.google.com/maps/dir/?api=1&destination=Osteria+Rifugio+Al+Boz+Mel+Borgo+Valbelluna"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Indirizzo · apri il navigatore</small>Loc. Al Boz, 32026 Mel di Borgo Valbelluna (BL)</span></a></div></div>
+    <div class="map rv"><iframe title="Mappa: Osteria Rifugio Al Boz" loading="lazy" referrerpolicy="no-referrer" src="https://maps.google.com/maps?q=Osteria%20Rifugio%20Al%20Boz%2C%20Mel%2C%20Borgo%20Valbelluna&amp;z=13&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Osteria Rifugio Al Boz · Loc. Al Boz, 32026 Mel di Borgo Valbelluna (BL)</span><span>Anteprima realizzata da Carlo Popescu come proposta. Foto e video da archivi gratuiti (Pexels / Mixkit).</span></div></footer>
+<nav class="mbar" aria-label="Azioni rapide"><a href="tel:+390437540282"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Prenota</a><a href="https://www.google.com/maps/dir/?api=1&destination=Osteria+Rifugio+Al+Boz+Mel+Borgo+Valbelluna"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Indicazioni</a></nav>
+<script>
+(function(){
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,cn=navigator.connection||{},slow=cn.saveData||/2g/.test(cn.effectiveType||"");
+  var v=document.getElementById("hv");
+  if(!reduce&&!slow){var s=document.createElement("source");s.src=innerWidth<700?"assets/hero-m.mp4":"assets/hero.mp4";s.type="video/mp4";s.onerror=function(){};v.appendChild(s);v.preload="auto";v.addEventListener("playing",function(){v.classList.add("ok")});var p=v.play();if(p&&p.catch)p.catch(function(){});}
+  var nav=document.getElementById("nav"),band=document.getElementById("bandImg"),tk=false;
+  function sc(){nav.classList.toggle("solid",scrollY>40);if(!reduce&&band){var r=band.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)band.style.transform="translateY("+(-r.top*.15-60)+"px)";}tk=false;}
+  addEventListener("scroll",function(){if(!tk){requestAnimationFrame(sc);tk=true;}},{passive:true});sc();
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target);}});},{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=((i%4)*90)+"ms";io.observe(el);});
+  var b=document.getElementById("burger");
+  b.addEventListener("click",function(){var o=nav.classList.toggle("open");b.setAttribute("aria-expanded",o);document.body.style.overflow=o?"hidden":"";});
+  document.querySelectorAll("#menu a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open");b.setAttribute("aria-expanded","false");document.body.style.overflow="";});});
+  var H={"1": [], "2": [], "3": [], "4": [], "5": [[9, 21]], "6": [[9, 23]], "0": [[9, 21]]};
+  try{var p=new Intl.DateTimeFormat("it-IT",{timeZone:"Europe/Rome",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date()),wd={lun:1,mar:2,mer:3,gio:4,ven:5,sab:6,dom:0},d,h,m;
+    p.forEach(function(x){if(x.type==="weekday")d=wd[x.value.slice(0,3).toLowerCase()];if(x.type==="hour")h=+x.value;if(x.type==="minute")m=+x.value;});
+    var li=document.querySelector('#orari li[data-d="'+d+'"]');if(li)li.classList.add("oggi");
+    var n=h+m/60,open=(H[d]||[]).some(function(r){return n>=r[0]&&n<r[1];});
+    document.getElementById("openTxt").textContent=open?"Aperto ora · Mel · Borgo Valbelluna":"Ora chiuso · prenota per il prossimo servizio";
+    if(!open)document.getElementById("dot").classList.add("off");
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
